@@ -163,6 +163,14 @@
           </div>
         </form>
 
+        <input type="text" name="hp" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+
+        <!-- Error Message (hidden) -->
+        <div id="formError" style="display:none; padding:2rem; background:#fdf2f2; border:1px solid #e5c8c8; margin-top:1rem;">
+          <p style="color:#7a2a2a; margin:0; font-weight:600;">Sorry, that didn't send.</p>
+          <p style="color:#7a2a2a; margin:.4rem 0 0; font-size:.9rem;">Please try again, or email us directly at <a href="mailto:info@teneightsconstruction.com" style="color:#7a2a2a; text-decoration:underline;">info@teneightsconstruction.com</a>.</p>
+        </div>
+
         <!-- Success Message (hidden) -->
         <div id="formSuccess" style="display:none; padding:2rem; background:#f0f4f0; border:1px solid #c8d8c8; margin-top:1rem;">
           <p style="color:#2a4a2a; margin:0; font-weight:600;">✓ Your message has been sent. We'll be in touch shortly.</p>
@@ -214,10 +222,38 @@
   document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
   // Form handler
-  document.getElementById('contactForm').addEventListener('submit', function(e) {
+  document.getElementById('contactForm').addEventListener('submit', async function(e) {
     e.preventDefault();
-    this.style.display = 'none';
-    document.getElementById('formSuccess').style.display = 'block';
+    const form = this;
+    const btn = document.getElementById('btn-submit-form');
+    const label = btn.textContent;
+    const errorBox = document.getElementById('formError');
+    const payload = Object.fromEntries(new FormData(form).entries());
+
+    if (payload.hp) { return; }
+    if (!payload.name || !payload.email || !payload.message) {
+      errorBox.style.display = 'block';
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    errorBox.style.display = 'none';
+
+    try {
+      const res = await fetch('https://davill353.app.n8n.cloud/webhook/ten-eights-enquiry', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) { throw new Error('HTTP ' + res.status); }
+      form.style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    } catch (err) {
+      btn.disabled = false;
+      btn.textContent = label;
+      errorBox.style.display = 'block';
+    }
   });
 </script>
 </body>
