@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Ten Eights Construction</title>
+  <meta name="description" content="Contact Ten Eights Construction to start a project, discuss a partnership, or learn more about our services in the Dallas–Fort Worth area.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .map-placeholder {
+      width: 100%;
+      height: 280px;
+      background: linear-gradient(135deg, #1a1917, #2a2720);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .map-placeholder::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 50%, rgba(184,137,63,0.15), transparent 60%);
+    }
+    .map-inner {
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+    .map-inner svg { color: var(--gold); width: 36px; height: 36px; margin-bottom: 0.75rem; }
+    .map-inner p { color: rgba(255,255,255,0.65); font-size: 0.85rem; margin: 0; }
+    .map-inner strong { color: white; display: block; font-size: 1rem; margin-bottom: 0.3rem; font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; }
+    .form-submit-note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&#215;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="approach.html">Our Approach</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="investors.html">Investors</a>
+  <a href="contact.html">Start a Project</a>
+</div>
+
+<header class="header scrolled" id="header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Ten Eights<small>Construction</small></a>
+    <nav class="nav-menu">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="approach.html">Our Approach</a>
+      <a class="nav-link" href="portfolio.html">Portfolio</a>
+      <a class="nav-link" href="investors.html">Investors</a>
+      <a class="nav-cta" href="contact.html">Start a Project</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="label">Contact</span>
+      <h1>Let's Build Something Exceptional.</h1>
+      <div class="gold-line"></div>
+      <p>Whether you're planning a luxury residence, townhome development, residential community, major renovation, or investment project — we'd love to learn more about your vision.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container contact-grid">
+
+      <!-- Contact Info -->
+      <div class="reveal">
+        <span class="label">Get In Touch</span>
+        <h2>Start the Conversation</h2>
+        <div class="gold-line"></div>
+        <p>We work with homeowners, developers, investors, and landowners across the Dallas–Fort Worth area. Tell us about your project and we'll be in touch promptly.</p>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <h4>Location</h4>
+            <p>Dallas–Fort Worth, Texas</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <h4>Email</h4>
+            <p>info@teneightconstruction.com</p>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <h4>Service Area</h4>
+            <p>Dallas–Fort Worth Metroplex &amp; surrounding areas</p>
+          </div>
+        </div>
+
+        <!-- DFW Map Placeholder -->
+        <div class="map-placeholder" aria-label="Dallas–Fort Worth, Texas">
+          <div class="map-inner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <strong>Dallas–Fort Worth, Texas</strong>
+            <p>Serving the DFW Metroplex &amp; surrounding region</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="reveal reveal-delay-1">
+        <span class="label" style="margin-bottom:1.4rem;display:block;">Tell Us About Your Project</span>
+        <form class="form" id="contactForm" novalidate>
+          <div class="form-row">
+            <input class="input" id="input-name" type="text" name="name" placeholder="Your Name" required>
+            <input class="input" id="input-email" type="email" name="email" placeholder="Email Address" required>
+          </div>
+          <div class="form-row">
+            <input class="input" id="input-phone" type="tel" name="phone" placeholder="Phone Number">
+            <select class="input" id="input-project-type" name="project_type">
+              <option value="" disabled selected>Project Type</option>
+              <option>Luxury Custom Home</option>
+              <option>Townhome Development</option>
+              <option>Residential Community</option>
+              <option>Major Renovation</option>
+              <option>Investor / Developer Partnership</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <input class="input" id="input-timeline" type="text" name="timeline" placeholder="Estimated Timeline / Budget Range">
+          <textarea class="input" id="input-message" name="message" placeholder="Tell us about your vision and project goals..." required></textarea>
+          <div>
+            <button type="submit" class="btn btn-gold" id="btn-submit-form" style="width:100%; justify-content:center; height:56px; font-size:0.75rem;">
+              Send Message
+            </button>
+            <p class="form-submit-note">We'll respond within 1–2 business days.</p>
+          </div>
+        </form>
+
+        <!-- Success Message (hidden) -->
+        <div id="formSuccess" style="display:none; padding:2rem; background:#f0f4f0; border:1px solid #c8d8c8; margin-top:1rem;">
+          <p style="color:#2a4a2a; margin:0; font-weight:600;">✓ Your message has been sent. We'll be in touch shortly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">Ten Eights<small>Construction</small></div>
+        <p>Residential Design · Construction · Development. Building exceptional homes and communities in the Dallas–Fort Worth area.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="approach.html">Our Approach</a>
+        <a href="portfolio.html">Portfolio</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Design</a>
+        <a href="services.html">Construction</a>
+        <a href="investors.html">Investor Partnerships</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="contact.html">Start a Project</a>
+        <a href="contact.html">Get in Touch</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ten Eights Construction. All rights reserved.</p>
+      <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 40));
+  document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileNav').classList.add('open'));
+  document.getElementById('mobileNavClose').addEventListener('click', () => document.getElementById('mobileNav').classList.remove('open'));
+  const observer = new IntersectionObserver(entries => entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); } }), {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // Form handler
+  document.getElementById('contactForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    this.style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  });
+</script>
+</body>
+</html>

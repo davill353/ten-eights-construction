@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Approach | Ten Eights Construction</title>
+  <meta name="description" content="Our proven 5-step process — Concept, Design, Build, Stage, and Deliver — ensures every project is executed with intention and excellence.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .approach-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+      margin-bottom: 5rem;
+    }
+    .approach-intro img {
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+    }
+    .approach-principles {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.25rem;
+      margin-top: 3rem;
+    }
+    .principle-card {
+      background: white;
+      border: 1px solid var(--line);
+      padding: 2rem;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .principle-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+    }
+    .principle-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 3rem;
+      color: var(--gold);
+      opacity: 0.25;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+    .principle-card h3 {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 0.6rem;
+    }
+    .principle-card p { font-size: 0.88rem; }
+    .quote-section {
+      padding: 6rem 0;
+      text-align: center;
+      background: var(--charcoal);
+    }
+    .quote-section blockquote {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2rem, 4vw, 3.5rem);
+      font-style: italic;
+      color: white;
+      max-width: 900px;
+      margin: 0 auto;
+      line-height: 1.3;
+    }
+    .quote-section blockquote span { color: var(--gold-light); }
+    @media (max-width: 900px) {
+      .approach-intro { grid-template-columns: 1fr; }
+      .approach-principles { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&#215;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="approach.html">Our Approach</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="investors.html">Investors</a>
+  <a href="contact.html">Start a Project</a>
+</div>
+
+<header class="header scrolled" id="header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Ten Eights<small>Construction</small></a>
+    <nav class="nav-menu">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="approach.html">Our Approach</a>
+      <a class="nav-link" href="portfolio.html">Portfolio</a>
+      <a class="nav-link" href="investors.html">Investors</a>
+      <a class="nav-cta" href="contact.html">Start a Project</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="label">Our Approach</span>
+      <h1>A Process Built Around Intention.</h1>
+      <div class="gold-line"></div>
+      <p>Great projects are not built by accident. They are built by intention — and by a team committed to excellence at every phase.</p>
+    </div>
+  </section>
+
+  <!-- Process Grid -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Our Process</span>
+        <h2>From Concept to Completion</h2>
+        <p>A proven framework that guides every project from the earliest ideas to the final delivery.</p>
+      </div>
+      <div class="process-grid">
+        <div class="process-step reveal">
+          <div class="step-num">01</div>
+          <h3>Concept</h3>
+          <p>We establish the vision, goals, and identity that guide the entire project — aligning creativity with practicality from day one.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-1">
+          <div class="step-num">02</div>
+          <h3>Design</h3>
+          <p>We develop layouts, architecture, interiors, materials, and details — bringing the vision to life through purposeful design decisions.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-2">
+          <div class="step-num">03</div>
+          <h3>Build</h3>
+          <p>We oversee construction, coordinate trades, manage schedules and budgets, and uphold the highest standards of quality throughout.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-3">
+          <div class="step-num">04</div>
+          <h3>Stage</h3>
+          <p>We furnish, style, and prepare spaces to create an emotional connection — showcasing their full potential to buyers and investors.</p>
+        </div>
+        <div class="process-step reveal reveal-delay-4">
+          <div class="step-num">05</div>
+          <h3>Deliver</h3>
+          <p>We complete final details, ensure everything meets our exacting standards, and prepare the project for its next chapter.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intro Detail -->
+  <section class="section">
+    <div class="container">
+      <div class="approach-intro">
+        <div class="reveal">
+          <img src="construction_blueprint.png" alt="Ten Eights Construction planning process" loading="lazy">
+        </div>
+        <div class="reveal reveal-delay-1">
+          <span class="label">Design-Led Thinking</span>
+          <h2>Every detail has a reason.</h2>
+          <div class="gold-line"></div>
+          <p>Our philosophy is that great homes are not designed by accident. Every choice — from the site orientation to the finish on a door handle — is made with purpose and intention.</p>
+          <p>We approach every project as a complete story. Our integrated team ensures that the design vision is preserved and refined through each phase, rather than compromised by miscommunication or poor coordination.</p>
+          <p>This is what makes Ten Eights different: design and construction working together from day one.</p>
+        </div>
+      </div>
+      <div class="approach-principles">
+        <div class="principle-card reveal">
+          <div class="principle-num">I</div>
+          <h3>Integrated Execution</h3>
+          <p>Design and construction working under one roof — no gaps, no miscommunication, no compromised vision.</p>
+        </div>
+        <div class="principle-card reveal reveal-delay-1">
+          <div class="principle-num">II</div>
+          <h3>Quality Without Compromise</h3>
+          <p>We set and hold high standards at every phase — from materials selection to final finishing touches.</p>
+        </div>
+        <div class="principle-card reveal reveal-delay-2">
+          <div class="principle-num">III</div>
+          <h3>Transparent Communication</h3>
+          <p>Clear, honest communication with clients, partners, and trades throughout every project milestone.</p>
+        </div>
+        <div class="principle-card reveal reveal-delay-3">
+          <div class="principle-num">IV</div>
+          <h3>Long-Term Value</h3>
+          <p>Every project is designed and built to last — delivering enduring value for owners, residents, and investors.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote -->
+  <section class="quote-section">
+    <div class="container">
+      <blockquote>
+        "Great projects are not built by accident.<br>
+        <span>They are built by intention.</span>"
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-black cta-banner">
+    <div class="container">
+      <span class="label">Start the Process</span>
+      <h2>Ready to Begin Your Project?</h2>
+      <p>Let's talk about what you're building and how our approach can bring your vision to life.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="contact.html" id="btn-approach-cta">Start a Project</a>
+        <a class="btn btn-white" href="about.html" id="btn-approach-about">Learn More About Us</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">Ten Eights<small>Construction</small></div>
+        <p>Residential Design · Construction · Development. Building exceptional homes and communities in the Dallas–Fort Worth area.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="approach.html">Our Approach</a>
+        <a href="portfolio.html">Portfolio</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Design</a>
+        <a href="services.html">Construction</a>
+        <a href="investors.html">Investor Partnerships</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="contact.html">Start a Project</a>
+        <a href="contact.html">Get in Touch</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ten Eights Construction. All rights reserved.</p>
+      <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 40));
+  document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileNav').classList.add('open'));
+  document.getElementById('mobileNavClose').addEventListener('click', () => document.getElementById('mobileNav').classList.remove('open'));
+  const observer = new IntersectionObserver(entries => entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); } }), {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Ten Eights Construction</title>
+  <meta name="description" content="Ten Eights Construction's growing portfolio of completed, current, and future residential projects across the Dallas–Fort Worth area.">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .portfolio-note {
+      background: var(--charcoal);
+      color: white;
+      padding: 2.5rem 2.8rem;
+      margin-top: 3rem;
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+    .portfolio-note p {
+      color: rgba(255,255,255,0.75);
+      flex: 1;
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+<div class="mobile-nav" id="mobileNav">
+  <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&#215;</button>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="services.html">Services</a>
+  <a href="approach.html">Our Approach</a>
+  <a href="portfolio.html">Portfolio</a>
+  <a href="investors.html">Investors</a>
+  <a href="contact.html">Start a Project</a>
+</div>
+
+<header class="header scrolled" id="header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">Ten Eights<small>Construction</small></a>
+    <nav class="nav-menu">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="approach.html">Our Approach</a>
+      <a class="nav-link" href="portfolio.html">Portfolio</a>
+      <a class="nav-link" href="investors.html">Investors</a>
+      <a class="nav-cta" href="contact.html">Start a Project</a>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- Page Hero -->
+  <section class="page-hero" style="background-image:url('hero_home.png');background-size:cover;background-position:center;">
+    <div style="position:absolute;inset:0;background:linear-gradient(105deg,rgba(9,9,10,0.9),rgba(9,9,10,0.6));"></div>
+    <div class="container" style="position:relative;z-index:2;">
+      <span class="label">Portfolio</span>
+      <h1>Projects In Motion.</h1>
+      <div class="gold-line"></div>
+      <p>Our portfolio is growing with each project. We are committed to honesty about where we are in our journey — and excitement about where we are going.</p>
+    </div>
+  </section>
+
+  <!-- Portfolio Grid -->
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">Our Work</span>
+        <h2>Completed, Current &amp; Future</h2>
+        <p>A transparent view of our project pipeline — reflecting the direction, craftsmanship, and vision of Ten Eights Construction.</p>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-card reveal">
+          <div class="portfolio-img">
+            <img src="interior_living.png" alt="Completed luxury residence interior" loading="lazy">
+            <span class="portfolio-status-badge">Completed</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Completed Projects</h3>
+            <p>A curated selection of completed homes and renovation work showcasing our commitment to detail, quality craftsmanship, and design-led execution.</p>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-1">
+          <div class="portfolio-img">
+            <img src="construction_blueprint.png" alt="Projects currently under design and construction" loading="lazy">
+            <span class="portfolio-status-badge" style="background:var(--taupe)">In Progress</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Current Projects</h3>
+            <p>Active projects currently in design and construction phases — each one being built with the same intention and standard that defines Ten Eights Construction.</p>
+          </div>
+        </div>
+        <div class="portfolio-card reveal reveal-delay-2">
+          <div class="portfolio-img">
+            <img src="townhome_community.png" alt="Future community developments by Ten Eights" loading="lazy">
+            <span class="portfolio-status-badge" style="background:var(--charcoal)">Coming Soon</span>
+          </div>
+          <div class="portfolio-body">
+            <h3>Future Communities</h3>
+            <p>Exciting residential communities and developments currently in the planning and pre-development phase — coming to the Dallas–Fort Worth area soon.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portfolio Note -->
+      <div class="portfolio-note">
+        <p>We are continuously building, designing, and developing. Our portfolio will continue to grow as our vision becomes reality. If you'd like to learn more about a specific project type or discuss a potential partnership, we'd love to connect.</p>
+        <a class="btn btn-gold" href="contact.html" id="btn-portfolio-contact">Start a Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hero Image Full Width -->
+  <div style="width:100%; height:480px; overflow:hidden; position:relative;">
+    <img src="hero_home.png" alt="Ten Eights Construction luxury home exterior" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;" loading="lazy">
+    <div style="position:absolute;inset:0;background:rgba(9,9,10,0.5);display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:2rem;">
+      <span class="label" style="color:var(--gold)">Dallas–Fort Worth, Texas</span>
+      <h2 style="color:white;font-style:italic;font-size:clamp(2rem,5vw,4rem);max-width:700px;">Building Homes That Tell a Story</h2>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <section class="section-black cta-banner">
+    <div class="container">
+      <span class="label">Let's Build Together</span>
+      <h2>Have a Project in Mind?</h2>
+      <p>Whether you're a homeowner, developer, or investor — reach out and let's build something exceptional together.</p>
+      <div class="btn-row">
+        <a class="btn btn-gold" href="contact.html" id="btn-portfolio-cta">Start a Project</a>
+        <a class="btn btn-white" href="investors.html" id="btn-portfolio-investors">Partner With Us</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand">Ten Eights<small>Construction</small></div>
+        <p>Residential Design · Construction · Development. Building exceptional homes and communities in the Dallas–Fort Worth area.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="approach.html">Our Approach</a>
+        <a href="portfolio.html">Portfolio</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Design</a>
+        <a href="services.html">Construction</a>
+        <a href="investors.html">Investor Partnerships</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="contact.html">Start a Project</a>
+        <a href="contact.html">Get in Touch</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Ten Eights Construction. All rights reserved.</p>
+      <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const header = document.getElementById('header');
+  window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 40));
+  document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileNav').classList.add('open'));
+  document.getElementById('mobileNavClose').addEventListener('click', () => document.getElementById('mobileNav').classList.remove('open'));
+  const observer = new IntersectionObserver(entries => entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('visible'); observer.unobserve(e.target); } }), {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
