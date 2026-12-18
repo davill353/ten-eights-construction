@@ -47,7 +47,7 @@ h1, h2, h3, h4 {
   letter-spacing: -0.02em;
 }
 
-h1 { font-size: clamp(3.2rem, 7vw, 7rem); }
+h1 { font-size: clamp(2.8rem, 6vw, 5.8rem); }
 h2 { font-size: clamp(2.4rem, 5vw, 5rem); }
 h3 { font-size: clamp(1.5rem, 2.5vw, 2.2rem); }
 h4 { font-size: clamp(1.1rem, 1.6vw, 1.5rem); }
@@ -164,7 +164,7 @@ img { display: block; max-width: 100%; }
 .brand {
   font-family: 'Cormorant Garamond', serif;
   font-weight: 400;
-  font-size: 1.45rem;
+  font-size: 1.7rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: white;
@@ -191,12 +191,12 @@ img { display: block; max-width: 100%; }
 
 .nav-link {
   font-family: 'Inter', sans-serif;
-  font-size: 0.65rem;
+  font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: rgba(255,255,255,0.78);
-  padding: 0.55rem 0.9rem;
+  padding: 0.6rem 1rem;
   transition: color 0.25s ease;
   position: relative;
 }
